@@ -5,10 +5,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:Formula 2
 X-Built-On-Cache-Miss:true
 BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
+LAST-MODIFIED:20261128T202732Z
+DTSTAMP:20261128T202732Z
 LOCATION:Qatar
-X-ECAL-SCHEDULE:
+X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 DTSTART:20261127T110000Z
 DTEND:20261127T114500Z
 SUMMARY:F2 Practice
@@ -19,7 +19,6 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Follow all the action on F1 TV and fiaformula2.com \n\nFollow on the go with F1 TV\nhttps://cal.f2fia.com/f/2jcdnw/3LpVh\n\nVisit the Race Hub\nhttps://cal.f2fia.com/f/2jcdnx/3LpVh\n\nFree sign up to F1 Unlocked\nhttps://cal.f2fia.com/f/2jcdny/3LpVh\n\nManage my ECAL\nhttps://cal.f2fia.com/f/2jcdnC/3LpVh\n\n
-X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -32,10 +31,10 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
+LAST-MODIFIED:20261128T202732Z
+DTSTAMP:20261128T202732Z
 LOCATION:Qatar
-X-ECAL-SCHEDULE:
+X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 DTSTART:20261127T150000Z
 DTEND:20261127T153000Z
 SUMMARY:F2 Kwalificatie
@@ -46,7 +45,6 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Follow all the action on F1 TV and fiaformula2.com \n\nFollow on the go with F1 TV\nhttps://cal.f2fia.com/f/2jcdnD/3LpVh\n\nVisit the Race Hub\nhttps://cal.f2fia.com/f/2jcdnF/3LpVh\n\nFree sign up to F1 Unlocked\nhttps://cal.f2fia.com/f/2jcdnH/3LpVh\n\nManage my ECAL\nhttps://cal.f2fia.com/f/2jcdnN/3LpVh\n\n
-X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -59,10 +57,10 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
+LAST-MODIFIED:20261128T202732Z
+DTSTAMP:20261128T202732Z
 LOCATION:Qatar
-X-ECAL-SCHEDULE:
+X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 DTSTART:20261128T161500Z
 DTEND:20261128T170500Z
 SUMMARY:F2 Feature Race
@@ -73,7 +71,6 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Follow all the action on F1 TV and fiaformula2.com \n\nFollow on the go with F1 TV\nhttps://cal.f2fia.com/f/2jcdnP/3LpVh\n\nVisit the Race Hub\nhttps://cal.f2fia.com/f/2jcdnQ/3LpVh\n\nFree sign up to F1 Unlocked\nhttps://cal.f2fia.com/f/2jcdnR/3LpVh\n\nManage my ECAL\nhttps://cal.f2fia.com/f/2jcdnV/3LpVh\n\n
-X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -86,10 +83,10 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
+LAST-MODIFIED:20261128T202732Z
+DTSTAMP:20261128T202732Z
 LOCATION:Qatar
-X-ECAL-SCHEDULE:
+X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 DTSTART:20261129T120000Z
 DTEND:20261129T130500Z
 SUMMARY:F2 Feature Race
@@ -100,7 +97,6 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Follow all the action on F1 TV and fiaformula2.com \n\nFollow on the go with F1 TV\nhttps://cal.f2fia.com/f/2jcdnW/3LpVh\n\nVisit the Race Hub\nhttps://cal.f2fia.com/f/2jcdnX/3LpVh\n\nFree sign up to F1 Unlocked\nhttps://cal.f2fia.com/f/2jcdnY/3LpVh\n\nManage my ECAL\nhttps://cal.f2fia.com/f/2jcdp2/3LpVh\n\n
-X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -113,10 +109,10 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
+LAST-MODIFIED:20261128T202732Z
+DTSTAMP:20261128T202732Z
 LOCATION:United Arab Emirates
-X-ECAL-SCHEDULE:
+X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:F2 Kwalificatie
@@ -127,7 +123,6 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Follow all the action on F1 TV and fiaformula2.com \n\nThe date and time of this event are to be confirmed.\n\nFollow on the go with F1 TV\nhttps://cal.f2fia.com/f/2j5jk9/3LpVh\n\nVisit the Race Hub\nhttps://cal.f2fia.com/f/2j5jkb/3LpVh\n\nFree sign up to F1 Unlocked\nhttps://cal.f2fia.com/f/2j5jkc/3LpVh\n\nManage my ECAL\nhttps://cal.f2fia.com/f/2j5jkg/3LpVh\n\n
-X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -140,10 +135,10 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
+LAST-MODIFIED:20261128T202732Z
+DTSTAMP:20261128T202732Z
 LOCATION:United Arab Emirates
-X-ECAL-SCHEDULE:
+X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:F2 Practice
@@ -154,7 +149,6 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Follow all the action on F1 TV and fiaformula2.com \n\nThe date and time of this event are to be confirmed.\n\nFollow on the go with F1 TV\nhttps://cal.f2fia.com/f/2hYcMx/3LpVh\n\nVisit the Race Hub\nhttps://cal.f2fia.com/f/2hYcMy/3LpVh\n\nFree sign up to F1 Unlocked\nhttps://cal.f2fia.com/f/2hYcMz/3LpVh\n\nManage my ECAL\nhttps://cal.f2fia.com/f/2hYcMD/3LpVh\n\n
-X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -167,10 +161,10 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
+LAST-MODIFIED:20261128T202732Z
+DTSTAMP:20261128T202732Z
 LOCATION:United Arab Emirates
-X-ECAL-SCHEDULE:
+X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:F2 Feature Race
@@ -181,7 +175,6 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Follow all the action on F1 TV and fiaformula2.com \n\nThe date and time of this event are to be confirmed.\n\nFollow on the go with F1 TV\nhttps://cal.f2fia.com/f/2j5jkh/3LpVh\n\nVisit the Race Hub\nhttps://cal.f2fia.com/f/2j5jkj/3LpVh\n\nFree sign up to F1 Unlocked\nhttps://cal.f2fia.com/f/2j5jkk/3LpVh\n\nManage my ECAL\nhttps://cal.f2fia.com/f/2j5jkn/3LpVh\n\n
-X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -194,10 +187,10 @@ DESCRIPTION:Reminder
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-LAST-MODIFIED:00010101T000000Z
-DTSTAMP:00010101T000000Z
+LAST-MODIFIED:20261128T202732Z
+DTSTAMP:20261128T202732Z
 LOCATION:United Arab Emirates
-X-ECAL-SCHEDULE:
+X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:F2 Feature Race
@@ -208,7 +201,6 @@ PRIORITY:5
 X-MICROSOFT-CDO-IMPORTANCE:1
 CLASS:PUBLIC
 DESCRIPTION:Follow all the action on F1 TV and fiaformula2.com \n\nThe date and time of this event are to be confirmed.\n\nFollow on the go with F1 TV\nhttps://cal.f2fia.com/f/2j5jkp/3LpVh\n\nVisit the Race Hub\nhttps://cal.f2fia.com/f/2j5jkq/3LpVh\n\nFree sign up to F1 Unlocked\nhttps://cal.f2fia.com/f/2j5jkr/3LpVh\n\nManage my ECAL\nhttps://cal.f2fia.com/f/2j5jkv/3LpVh\n\n
-X-ECAL-SCHEDULE:642bc08b75bca3000d6b659a
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
